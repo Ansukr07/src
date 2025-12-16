@@ -1,10 +1,11 @@
 import Link from "next/link";
 
+// Footer component: Displays the site footer with About Us, Newsletter subscription, Quick Links, and Copyright information.
 export function Footer() {
   return (
     <footer className="bg-gradient-to-b from-gray-900 to-black border-t border-gray-700 text-gray-300">
       <div className="container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-        {/* Small About Section */}
+        {/* About Us Section: Brief introduction to HealthMate Pro */}
         <div>
           <h3 className="text-lg font-bold mb-4 text-white">About Us</h3>
           <p className="text-sm leading-relaxed">
@@ -14,7 +15,7 @@ export function Footer() {
           </p>
         </div>
 
-        {/* Newsletter */}
+        {/* Newsletter Subscription Section: Form to collect user emails for updates */}
         <div>
           <h3 className="text-lg font-bold mb-4 text-white">
             Subscribe to Our Newsletter
@@ -38,7 +39,7 @@ export function Footer() {
           </form>
         </div>
 
-        {/* Quick Links (Right Column but Centered Content) */}
+        {/* Quick Links Section: Navigation links for individuals (Chatbot, Resources, etc.) */}
         <div className="flex flex-col items-center md:items-center">
           <h3 className="text-lg font-bold mb-4 text-white">For Individuals</h3>
           <ul className="text-sm space-y-1 text-center">
@@ -56,6 +57,7 @@ export function Footer() {
         </div>
       </div>
 
+      {/* Copyright Section: Dynamic year and copyright notice */}
       <div className="border-t border-gray-700 text-center py-4 text-xs text-gray-400">
         &copy; {new Date().getFullYear()} HealthMate Pro. All rights reserved.
       </div>
